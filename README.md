@@ -7,7 +7,7 @@
 
 > Space'e bas, zıpla, borulara çarpma. Basit görünüyor, değil mi? 😏
 
-Hiçbir oyun motoru kullanmadan, sadece bir **Timer**, birkaç **sınıf** ve biraz fizikle Flappy Bird'ü Windows Forms'ta yeniden yazdım. Oyun geliştirme geçmişimden gelen bir alışkanlıkla oyun mantığını çizimden tamamen ayırdım. YMH 219 Nesne Tabanlı Programlama dersi için geliştirdim.
+Hiçbir oyun motoru yok: sadece bir **Timer**, birkaç **sınıf** ve biraz fizikle Windows Forms'ta yeniden yazılmış bir Flappy Bird. Oyun mantığı çizimden tamamen ayrı. YMH 219 Nesne Tabanlı Programlama dersi için **Claude (yapay zekâ) ile birlikte** geliştirdim.
 
 ![Oyun ekranı](screenshots/oyun.png)
 
